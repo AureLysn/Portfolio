@@ -6,11 +6,12 @@ lane: work
 project: 2026-su-kien-hop-tac
 status: final
 door: Branding
+evidence: ["[[case-study-su-kien-hop-tac]]"]
 aliases: ["showcase su kien hop tac", "event branding showcase", "bo an pham su kien"]
 related: ["[[_DESIGN-SHOWCASE-MOC]]", "[[_PORTFOLIO-MOC]]", "[[case-study-su-kien-hop-tac]]", "[[2026-su-kien-hop-tac]]"]
 asset_source: "02_Storage/03_Finished_Work/Design/B_event-social-brand/2026-su-kien-hop-tac/"
 tags: [d/brand, k/showcase, p/portfolio]
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 ---
 
 # Showcase: Sự kiện Hợp tác Quốc tế — Hệ thống ấn phẩm 8 hạng mục
