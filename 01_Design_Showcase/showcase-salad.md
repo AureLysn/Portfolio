@@ -6,11 +6,12 @@ lane: work
 project: 2024-salad
 status: final
 door: Art
+evidence: ["[[case-study-salad]]"]
 aliases: ["showcase salad", "case study salad showcase", "salad animation showcase"]
 related: ["[[_DESIGN-SHOWCASE-MOC]]", "[[_PORTFOLIO-MOC]]", "[[case-study-salad]]", "[[2024-salad]]", "[[salad-role]]"]
 asset_source: "02_Storage/03_Finished_Work/Design/A_2d-3d-animation/2024-salad/"
 tags: [d/game, k/showcase, p/portfolio]
-last_updated: 2026-11-13
+last_updated: 2026-12-07
 ---
 
 # Showcase: S.A.L.A.D — 2D Action Platform Game
