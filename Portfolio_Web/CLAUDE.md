@@ -6,7 +6,7 @@ This is the only rules file here; the former `AGENTS.md` was merged into it on 2
 
 | You need | Read |
 |---|---|
-| The vault's operating contract | `D:\AureLysn\CLAUDE.md` |
+| The vault's operating contract | `<vault>\CLAUDE.md` |
 | How to talk to Aurel (reply in Vietnamese, peer register) | `01_Origine/05_Meta/Schema/12-user-profile.md` |
 | Why the site has one front page and two doors (Art · Branding) | `01_Origine/01_Identity/Portfolio_Plan/one-site-two-doors-decision.md` (private vault) |
 | What may and may not appear on the site | `01_Origine/05_Meta/Schema/04-lanes.md` §1.3 (*No direct promotion from `personal` to `04_Portfolio/`*) |
@@ -20,7 +20,7 @@ None of those rules are restated here — a rule written in two places is two ru
    and private personal drafts are never copied here.
 2. **A commit here is close to publishing.** Git keeps every draft forever, and the site is
    built from what is committed. Unfinished content carries `draft: true`.
-3. **Snapshot boundary.** This folder sits inside `D:\AureLysn\04_Portfolio\Portfolio_Web`, so the vault's `snapshot`
+3. **Snapshot boundary.** This folder sits inside `<vault>\04_Portfolio\Portfolio_Web`, so the vault's `snapshot`
    zips it. `node_modules/`, `.astro/` and `dist/` are excluded.
    **Anything else here is zipped every time** — keep heavy media (video, source PSDs) out of this
    tree.
